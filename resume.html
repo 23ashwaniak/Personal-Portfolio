@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Resume - Ashwani Umesh</title>
+    <meta
+      name="description"
+      content="Professional resume of Ashwani Umesh - Frontend Developer." />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  </head>
+  <body>
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html">AS</a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="resume.html" class="nav-link active">Resume</a></li>
+          <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <button id="themeToggle" class="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header bg-gradient">
+      <div class="container">
+        <h1>My Resume</h1>
+        <p>Professional experience, education, and qualifications</p>
+      </div>
+    </header>
+
+    <!-- Resume Section -->
+    <main class="resume-page section">
+      <div class="container">
+        <!-- Professional Summary -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-user"></i> Professional Summary</h2>
+          <p>
+            Frontend Developer with a strong foundation in HTML, CSS, and
+            JavaScript. Experienced in building responsive and user-friendly web
+            applications through hands-on projects. Comfortable with modern
+            JavaScript concepts, problem-solving, and adapting quickly to new
+            technologies.
+          </p>
+        </section>
+        <br />
+        <!-- Education -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+          <div class="resume-content">
+            <div class="education-item card">
+              <div class="education-header">
+                <h3>Master of Computer Application (M.C.A.)</h3>
+                <span class="date">2022 - 2024</span>
+              </div>
+              <p class="institution">
+                Technocrat Institute of Technology, Bhopal
+              </p>
+              <p class="university">RGPV University, Madhya Pradesh</p>
+              <p class="grade">With Honours and CGPA of 8.23</p>
+            </div>
+
+            <div class="education-item card">
+              <div class="education-header">
+                <h3>Bachelor of Computer Application (B.C.A.)</h3>
+                <span class="date">2019 - 2022</span>
+              </div>
+              <p class="institution">Government PG College, Panchkula</p>
+              <p class="university">Kurukshetra University, Haryana</p>
+              <p class="grade">With distinct percentage of 76.02%.</p>
+            </div>
+
+            <div class="education-item card">
+              <div class="education-header">
+                <h3>Senior and Higher Secondary</h3>
+                <span class="date">2017 - 2019</span>
+              </div>
+              <p class="institution">CBSE - Senior Secondary</p>
+              <p class="grade">With aggregate percentile of 79.60%.</p>
+              <p class="institution">CBSE - Higher Secondary</p>
+              <p class="grade">With CGPA of 9.8 CGPA.</p>
+            </div>
+          </div>
+        </section>
+        <br />
+        <!-- Technical Skills -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-code"></i> Technical Skills</h2>
+          <div class="skills-categories">
+            <div class="skill-category-resume card">
+              <h4>Frontend</h4>
+              <div class="skill-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript (ES6+)</span>
+                <span>React</span>
+                <span>Responsive Design</span>
+              </div>
+            </div>
+            <div class="skill-category-resume card">
+              <h4>Tools & Platforms</h4>
+              <div class="skill-tags">
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+                <span>Firebase</span>
+                <span>Netlify</span>
+              </div>
+            </div>
+            <div class="skill-category-resume card">
+              <h4>Core Concepts</h4>
+              <div class="skill-tags">
+                <span>DOM Manipulation</span>
+                <span>Async/Await</span>
+                <span>RESTful APIs</span>
+                <span>Version Control</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <br />
+        <br />
+        <!-- Projects -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+
+          <div class="project-item card">
+            <h3>Portfolio Website</h3>
+            <p class="project-tech">
+              HTML5, CSS3, JavaScript, Responsive Design
+            </p>
+            <ul>
+              <li>
+                Designed and developed a personal portfolio to showcase skills
+                and projects
+              </li>
+              <li>
+                Implemented clean UI, smooth animations, and responsive layout
+              </li>
+              <li>
+                Optimized for performance, accessibility, and cross-browser
+                compatibility
+              </li>
+            </ul>
+          </div>
+
+          <div class="project-item card">
+            <h3>Wanderlust – Travel Agency Website</h3>
+            <p class="project-tech">HTML5, CSS3, JavaScript</p>
+            <ul>
+              <li>
+                Built a travel agency website showcasing destinations and tour
+                packages
+              </li>
+              <li>
+                Designed engaging sections for reviews, offers, and booking
+                inquiries
+              </li>
+              <li>Focused on visual appeal and user-friendly navigation</li>
+            </ul>
+          </div>
+
+          <div class="project-item card">
+            <h3>Hospital Website</h3>
+            <p class="project-tech">HTML5, CSS3, JavaScript</p>
+            <ul>
+              <li>
+                Created a healthcare website with doctor listings and department
+                sections
+              </li>
+              <li>
+                Included emergency information and appointment request features
+              </li>
+              <li>Designed with a patient-first, clean, and professional UI</li>
+            </ul>
+          </div>
+
+          <div class="project-item card">
+            <h3>News Website</h3>
+            <p class="project-tech">HTML5, CSS3, JavaScript</p>
+            <ul>
+              <li>
+                Developed a responsive news website with featured and
+                category-based articles
+              </li>
+              <li>Focused on content hierarchy and readability</li>
+              <li>Ensured smooth performance across devices</li>
+            </ul>
+          </div>
+
+          <div class="project-item card">
+            <h3>E-Commerce Platform</h3>
+            <p class="project-tech">HTML5, CSS3, JavaScript</p>
+            <ul>
+              <li>
+                Built an e-commerce frontend with product listings and shopping
+                cart UI
+              </li>
+              <li>
+                Implemented category browsing and user-friendly shopping flow
+              </li>
+              <li>
+                Designed scalable layout suitable for real-world online stores
+              </li>
+            </ul>
+          </div>
+        </section>
+        <br />
+        <br />
+        <!-- Certifications -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-certificate"></i> Certifications</h2>
+          <div class="certifications-grid">
+            <div class="cert-item card">
+              <h4>HTML5 Certification</h4>
+              <p>Web markup and structure</p>
+            </div>
+            <div class="cert-item card">
+              <h4>CSS3 & Responsive Design</h4>
+              <p>Advanced styling</p>
+            </div>
+            <div class="cert-item card">
+              <h4>JavaScript Programming</h4>
+              <p>ES6+ development</p>
+            </div>
+            <div class="cert-item card">
+              <h4>Git Version Control</h4>
+              <p>Collaboration & code management</p>
+            </div>
+
+            <div class="cert-item card">
+              <h4>Web Development Fundamentals</h4>
+              <p>Core web technologies</p>
+            </div>
+          </div>
+          <div class="cert-link">
+            <a href="certificates.html" class="btn btn-secondary">View All
+              Certificates</a>
+          </div>
+        </section>
+        <br>
+
+        <!-- Languages -->
+        <section class="resume-section fade-in">
+          <h2><i class="fas fa-language"></i> Languages</h2>
+          <div class="languages">
+            <div class="language-item card">
+              <span class="language">Hindi</span>
+              <span class="proficiency">Native</span>
+            </div>
+            <div class="language-item card">
+              <span class="language">English</span>
+              <span class="proficiency">Professional</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="resume.html">Resume</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>Shahi Mazra, Mohali, Punjab, India</p>
+          <p>
+            Email:
+            <a
+              href="mailto:23ashwanisingh@email.com">23ashwanisingh@email.com</a>
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Me</h4>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/cool_dude_ashwani/"
+              target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ashwani-singh-26084725b/"
+              target="_blank">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/23ashwaniak" target="_blank">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span> Ashwani Umesh. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="app.js"></script>
+  </body>
+</html>

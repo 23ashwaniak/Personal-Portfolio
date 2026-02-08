@@ -1,0 +1,564 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ashwani Umesh - Front End Developer</title>
+    <meta
+      name="description"
+      content="Ashwani Umesh - Aspiring Front End Web Developer skilled in HTML5, CSS3, JavaScript, React, Python, and MySQL." />
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet" />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  </head>
+
+  <body>
+    <!-- Skip to Content -->
+    <a href="#home" class="skip-to-content">Skip to main content</a>
+
+    <!-- Progress Bar -->
+    <div class="progress-bar" id="progressBar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="logo">
+          <a href="index.html">AS</a>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="skills.html" class="nav-link">Skills</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="certificates.html" class="nav-link">Certificates</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+        <button class="mobile-menu">
+          <span></span><span></span><span></span>
+        </button>
+        <button id="themeToggle" class="theme-toggle">
+          <i class="fas fa-moon"></i>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="portfolio-hero section">
+      <div class="container">
+        <div class="portfolio-hero-grid">
+          <div class="portfolio-image-wrapper fade-in">
+            <img
+              src="assets/Ashwani Image.jpg"
+              alt="Ashwani Umesh Profile"
+              class="portfolio-profile-image" />
+          </div>
+
+          <div class="portfolio-hero-content fade-in">
+            <p class="portfolio-label">ABOUT ME</p>
+            <h1 class="portfolio-title">
+              I'm Ashwani Umesh, an Aspiring
+              <span class="typing-container"></span>
+            </h1>
+          </div>
+        </div>
+
+        <div class="portfolio-description fade-in">
+          <p class="portfolio-bio">
+            Strong academic background in Computer Applications and hands-on
+            experience through multiple web development projects. Skilled in
+            building responsive, user-friendly web interfaces using modern
+            JavaScript concepts.
+          </p>
+        </div>
+
+        <div class="portfolio-cta-section fade-in">
+          <div class="portfolio-buttons">
+            <a href="about.html" class="portfolio-btn">About</a>
+            <a href="skills.html" class="portfolio-btn">Skills</a>
+            <a href="resume.html" class="portfolio-btn">Resume</a>
+            <a href="certificates.html" class="portfolio-btn">Certificates</a>
+            <a href="contact.html" class="portfolio-btn">Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Overview -->
+    <section class="quick-overview section bg-light">
+      <div class="container">
+        <div class="overview-grid">
+          <div class="overview-card card fade-in">
+            <i class="fas fa-code"></i>
+            <h3>Front-End Development</h3>
+            <p>
+              React & JavaScript Enthusiast | Passionate About Building
+              Responsive & User-Centric Interfaces
+            </p>
+          </div>
+          <div class="overview-card card fade-in">
+            <i class="fas fa-mobile-alt"></i>
+            <h3>JavaScript Concepts</h3>
+            <p>
+              DOM Manipulation, Closures, Arrays & Methods, OOP, Async/Await,
+              Fetch API
+            </p>
+          </div>
+          <div class="overview-card card fade-in">
+            <i class="fas fa-tools"></i>
+            <h3>Tools & Platforms</h3>
+            <p>Git, GitHub, VS Code, Netlify, Firebase</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section class="featured-projects section">
+      <div class="container">
+        <h2 class="section-title">Featured Projects</h2>
+        <p class="section-subtitle">Some of my recent work that I'm proud of</p>
+
+        <div class="featured-grid">
+          <!-- Project Card 1 -->
+          <div class="featured-card card">
+            <div class="featured-image">
+              <img
+                src="assets/projects/Portfolio.png"
+                alt="Portfolio Website" />
+              <div class="featured-overlay">
+                <div class="featured-links">
+                  <a href="projects.html" class="featured-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="featured-content">
+              <h3>Portfolio Website</h3>
+              <p>
+                A modern, responsive portfolio showcasing my skills and projects
+                with elegant animations.
+              </p>
+              <div class="featured-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 2 -->
+          <div class="featured-card card">
+            <div class="featured-image">
+              <img
+                src="assets/projects/Travel.png"
+                alt="Travel Agency Platform" />
+              <div class="featured-overlay">
+                <div class="featured-links">
+                  <a href="projects.html" class="featured-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="featured-content">
+              <h3>Travel Agency Website</h3>
+              <p>
+                A travel agency website showcasing destinations, packages,
+                reviews, and booking sections with a visually engaging and
+                user-friendly interface.
+              </p>
+              <div class="featured-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Firebase</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project Card 3 -->
+          <div class="featured-card card">
+            <div class="featured-image">
+              <img src="assets/projects/Hospital.png" alt="Hospital Website" />
+              <div class="featured-overlay">
+                <div class="featured-links">
+                  <a href="projects.html" class="featured-link">View Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="featured-content">
+              <h3>Hospital Website</h3>
+              <p>
+                A modern hospital website featuring departments, doctors,
+                emergency services, and a quick appointment request system with
+                a patient-first UI.
+              </p>
+              <div class="featured-tags">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="featured-cta">
+          <a href="projects.html" class="btn btn-primary">View All Projects</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Showcase Section -->
+    <section class="skills-showcase section bg-light">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <p class="section-subtitle">Technologies I work with</p>
+
+        <div class="skills-showcase-grid">
+          <!-- Skill Item 1 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fab fa-html5"></i>
+            </div>
+            <h4>HTML5</h4>
+            <p>Semantic markup, accessibility, modern standards</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="90%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">90%</span>
+          </div>
+
+          <!-- Skill Item 2 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fab fa-css3-alt"></i>
+            </div>
+            <h4>CSS3</h4>
+            <p>Flexbox, Grid, animations, responsive design</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="85%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">85%</span>
+          </div>
+
+          <!-- Skill Item 3 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fab fa-js-square"></i>
+            </div>
+            <h4>JavaScript</h4>
+            <p>ES6+, DOM, async programming, modern JS</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="80%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">80%</span>
+          </div>
+
+          <!-- Skill Item 4 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fab fa-react"></i>
+            </div>
+            <h4>React</h4>
+            <p>Components, hooks, state management</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="70%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">70%</span>
+          </div>
+
+          <!-- Skill Item 5 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fab fa-git-alt"></i>
+            </div>
+            <h4>Git & GitHub</h4>
+            <p>Version control, collaboration, workflows</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="75%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">75%</span>
+          </div>
+
+          <!-- Skill Item 6 -->
+          <div class="skill-showcase-item card">
+            <div class="skill-showcase-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <h4>Responsive Design</h4>
+            <p>Mobile-first, cross-browser compatibility</p>
+            <div class="skill-showcase-bar">
+              <div
+                class="skill-showcase-progress"
+                data-width="85%"
+                style="width: 0"></div>
+            </div>
+            <span class="skill-percentage">85%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats/Numbers Section -->
+    <section class="stats-section section">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-code"></i>
+            </div>
+            <div class="stat-number" data-target="25">0</div>
+            <p class="stat-label">Projects Completed</p>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-certificate"></i>
+            </div>
+            <div class="stat-number" data-target="6">0</div>
+            <p class="stat-label">Certifications</p>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fab fa-github"></i>
+            </div>
+            <div class="stat-number" data-target="50">0</div>
+            <p class="stat-label">GitHub Commits</p>
+          </div>
+
+          <div class="stat-item">
+            <div class="stat-icon">
+              <i class="fas fa-coffee"></i>
+            </div>
+            <div class="stat-number" data-target="100">0</div>
+            <p class="stat-label">Cups of Coffee</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog/Articles Section (Optional) -->
+    <section class="blog-section section">
+      <div class="container">
+        <h2 class="section-title">Latest Articles</h2>
+        <p class="section-subtitle">
+          Thoughts on web development and technology
+        </p>
+
+        <div class="blog-grid">
+          <!-- Blog Post 1 -->
+          <div class="blog-card card">
+            <div class="blog-image">
+              <img
+                src="assets/certificates/Ashwani_Singh_Building_a_Website_page-0001.jpg"
+                alt="Blog Post" />
+              <span class="blog-date">Jan 15, 2024</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-category">Web Development</div>
+              <h3>Getting Started with React</h3>
+              <p>
+                A beginner's guide to understanding and using React
+                effectively in your projects.
+              </p>
+              <a href="#" class="blog-link">Read More <i
+                  class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Blog Post 2 -->
+          <div class="blog-card card">
+            <div class="blog-image">
+              <img src="assets/certificates/Ashwani_Singh_CSS_page-0001.jpg"
+                alt="Blog Post" />
+              <span class="blog-date">Jan 10, 2024</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-category">CSS</div>
+              <h3>Modern CSS Techniques for 2024</h3>
+              <p>
+                Explore the latest CSS features and best practices for building
+                modern web interfaces.
+              </p>
+              <a href="#" class="blog-link">Read More <i
+                  class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+
+          <!-- Blog Post 3 -->
+          <div class="blog-card card">
+            <div class="blog-image">
+              <img
+                src="assets/certificates/Ashwani_Singh_JavaScript_page-0001.jpg"
+                alt="Blog Post" />
+              <span class="blog-date">Jan 5, 2024</span>
+            </div>
+            <div class="blog-content">
+              <div class="blog-category">JavaScript</div>
+              <h3>Async/Await Made Simple</h3>
+              <p>
+                Understanding asynchronous JavaScript and how to write cleaner
+                async code.
+              </p>
+              <a href="#" class="blog-link">Read More <i
+                  class="fas fa-arrow-right"></i></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="contact-cta-section section bg-gradient">
+      <div class="container">
+        <div class="contact-cta-content">
+          <h2>Ready to Start a Project?</h2>
+          <p>
+            Let's work together to bring your ideas to life. I'm available for
+            freelance projects and collaborations.
+          </p>
+          <div class="contact-cta-buttons">
+            <a href="contact.html" class="btn btn-light">Get In Touch</a>
+            <a href="resume.html" class="btn btn-outline-light">Download
+              Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section">
+      <div class="container">
+        <h2 class="section-title">Frequently Asked Questions</h2>
+        <div class="faq-grid">
+          <div class="faq-item card fade-in">
+            <h4>What services do you offer?</h4>
+            <p>
+              I specialize in frontend web development including HTML, CSS,
+              JavaScript, and React. I build responsive websites and web
+              applications with clean, maintainable code.
+            </p>
+          </div>
+          <div class="faq-item card fade-in">
+            <h4>What's your typical project timeline?</h4>
+            <p>
+              Simple websites take 1-2 weeks, while complex applications may
+              take 1-3 months. I provide detailed timelines after discussing
+              your requirements.
+            </p>
+          </div>
+          <div class="faq-item card fade-in">
+            <h4>Do you work on remote projects?</h4>
+            <p>
+              Yes! I'm experienced with remote collaboration using tools like
+              Git, Slack, and video calls for smooth communication.
+            </p>
+          </div>
+          <div class="faq-item card fade-in">
+            <h4>Are you available for internships?</h4>
+            <p>
+              Absolutely! I'm actively seeking internship opportunities to gain
+              practical experience and contribute to real-world projects.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="home-cta section bg-light">
+      <div class="container">
+        <div class="cta-content fade-in">
+          <h2>Let's Build Something Amazing Together</h2>
+          <p>
+            I'm always excited to collaborate on interesting projects and
+            explore new opportunities in web development.
+          </p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+            <a href="resume.html" class="btn btn-secondary">View Resume</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-content">
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <a href="about.html">About</a>
+          <a href="skills.html">Skills</a>
+          <a href="resume.html">Resume</a>
+          <a href="certificates.html">Certificates</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <div class="footer-section">
+          <h4>Contact Info</h4>
+          <p>Shahi Mazra, Mohali, Punjab, India</p>
+          <p>
+            Email:
+            <a
+              href="mailto:23ashwanisingh@email.com">23ashwanisingh@email.com</a>
+          </p>
+        </div>
+        <div class="footer-section">
+          <h4>Follow Me</h4>
+          <div class="social-links">
+            <a
+              href="https://www.instagram.com/cool_dude_ashwani/"
+              target="_blank">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.linkedin.com/in/ashwani-singh-26084725b/"
+              target="_blank">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://github.com/23ashwaniak" target="_blank">
+              <i class="fab fa-github"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; <span id="year"></span> Ashwani Umesh. All rights reserved.
+        </p>
+      </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="app.js"></script>
+  </body>
+</html>
